@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Ali Ahmad",
+    "age": 20,
+    "mark": 87.5,
+    "isSuccessful": true
+  },
+  {
+    "id": 2,
+    "name": "Lina Khaled",
+    "age": 22,
+    "mark": 64.0,
+    "isSuccessful": true
+  },
+  {
+    "id": 3,
+    "name": "Samer Youssef",
+    "age": 19,
+    "mark": 49.5,
+    "isSuccessful": false
+  },
+  {
+    "id": 4,
+    "name": "Mira Hasan",
+    "age": 21,
+    "mark": 73.2,
+    "isSuccessful": true
+  },
+  {
+    "id": 5,
+    "name": "Omar Nasser",
+    "age": 23,
+    "mark": 32.8,
+    "isSuccessful": false
+  },
+  {
+    "id": 1,
+    "name": "Ali Ahmad",
+    "age": 20,
+    "mark": 87.5,
+    "isSuccessful": true
+  },
+  {
+    "id": 2,
+    "name": "Lina Khaled",
+    "age": 22,
+    "mark": 64.0,
+    "isSuccessful": true
+  },
+  {
+    "id": 3,
+    "name": "Samer Youssef",
+    "age": 19,
+    "mark": 49.5,
+    "isSuccessful": false
+  },
+  {
+    "id": 4,
+    "name": "Mira Hasan",
+    "age": 21,
+    "mark": 73.2,
+    "isSuccessful": true
+  },
+  {
+    "id": 5,
+    "name": "Omar Nasser",
+    "age": 23,
+    "mark": 32.8,
+    "isSuccessful": false
+  },
+  {
+    "id": 1,
+    "name": "Ali Ahmad",
+    "age": 20,
+    "mark": 87.5,
+    "isSuccessful": true
+  },
+  {
+    "id": 2,
+    "name": "Lina Khaled",
+    "age": 22,
+    "mark": 64.0,
+    "isSuccessful": true
+  },
+  {
+    "id": 3,
+    "name": "Samer Youssef",
+    "age": 19,
+    "mark": 49.5,
+    "isSuccessful": false
+  },
+  {
+    "id": 4,
+    "name": "Mira Hasan",
+    "age": 21,
+    "mark": 73.2,
+    "isSuccessful": true
+  },
+  {
+    "id": 5,
+    "name": "Omar Nasser",
+    "age": 23,
+    "mark": 32.8,
+    "isSuccessful": false
+  }
+]
